@@ -1,0 +1,89 @@
+{
+  "about": [
+    "Results-driven HR Officer with 4+ years across core HR operations, workforce planning, performance management and the full training lifecycle.",
+    "Strong command of Saudi labor-law procedures and policy governance, keeping HR processes compliant, timely and auditable.",
+    "Known for producing executive-ready HR dashboards and reports for management.",
+    "Accounting background (B.Comm.) with hands-on payroll experience, supporting C&B coordination."
+  ],
+  "skillGroups": [
+    {
+      "title": "HR Operations & Compliance",
+      "items": [
+        "HR Operations",
+        "Employee Relations",
+        "Policy Governance",
+        "Saudi Labor Law Compliance",
+        "HR Documentation & Reporting"
+      ]
+    },
+    {
+      "title": "Workforce & Organization",
+      "items": [
+        "Workforce Planning",
+        "Manpower Plans",
+        "Job Descriptions",
+        "Org Charts",
+        "Succession & Career Paths"
+      ]
+    },
+    {
+      "title": "Performance & Development",
+      "items": [
+        "Performance Management (KPIs / Appraisals)",
+        "Training Needs Analysis (TNA)",
+        "Annual Training Plans",
+        "Post-Training Evaluation"
+      ]
+    },
+    {
+      "title": "Compensation & Benefits",
+      "items": [
+        "C&B Coordination",
+        "Payroll"
+      ]
+    },
+    {
+      "title": "HRIS & Office Tools",
+      "items": [
+        "Orion ERP",
+        "Odoo HR",
+        "Microsoft Excel",
+        "Microsoft Word"
+      ]
+    },
+    {
+      "title": "Saudi Government Platforms",
+      "items": [
+        "Qiwa",
+        "Mudad",
+        "GOSI",
+        "Absher Business",
+        "Muqeem",
+        "HRDF"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "title": "B.Comm. (Accounting)",
+      "initials": "BC",
+      "location": "Arish University, Egypt",
+      "year": "2015 – 2019 · Grade: 76.2% (Good)"
+    }
+  ],
+  "courses": [
+    "Human Resources Management — Cairo, 2020",
+    "ICDL — Zagazig, 2018"
+  ],
+  "languages": [
+    {
+      "language": "Arabic",
+      "level": "Native"
+    },
+    {
+      "language": "English",
+      "level": "Very Good"
+    }
+  ],
+  "interests": []
+}

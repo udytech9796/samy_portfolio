@@ -1,0 +1,48 @@
+{
+  "experience": [
+    {
+      "jobTitle": "HR",
+      "company": "WIBA Holding — وهيبة القابضة",
+      "location": "Libya",
+      "dateFrom": "Jan 2026",
+      "dateTo": "Present",
+      "skills": [],
+      "technology": []
+    },
+    {
+      "jobTitle": "HR Officer",
+      "company": "Al Muhaidib Group (Marjan Factory)",
+      "location": "Dammam, Saudi Arabia",
+      "dateFrom": "Sep 2021",
+      "dateTo": "Dec 2025",
+      "skills": [
+        "Own day-to-day HR operations: org charts, manpower plans, job descriptions and policy governance.",
+        "Run performance cycles and link outcomes to development/succession plans and career paths.",
+        "Lead the training lifecycle: TNA, annual plan, execution follow-up and post-training evaluation.",
+        "Handle employee relations and ensure compliance with Saudi labor-law procedures.",
+        "Maintain HRIS records and issue periodic dashboards and reports for management."
+      ],
+      "technology": [
+        "Orion ERP (HRIS)",
+        "Qiwa",
+        "Mudad",
+        "GOSI",
+        "Absher Business",
+        "Muqeem",
+        "HRDF"
+      ]
+    },
+    {
+      "jobTitle": "Accountant",
+      "company": "Arcon Group (Construction)",
+      "location": "Egypt",
+      "dateFrom": "Jan 2020",
+      "dateTo": "Jul 2021",
+      "skills": [
+        "Processed payroll and petty cash; handled bank relations and vendor/customer invoices.",
+        "Prepared contractors’ extracts and reconciled payments on schedule."
+      ],
+      "technology": []
+    }
+  ]
+}
