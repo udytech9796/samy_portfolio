@@ -1,0 +1,19 @@
+{
+  "@@locale": "en",
+  "tabAbout": "About",
+  "tabExperience": "Experience",
+  "tabProjects": "Highlights",
+  "professionalSummary": "Professional Summary",
+  "coreSkills": "Core Strengths",
+  "education": "Education",
+  "languages": "Languages",
+  "personalInterests": "Personal Interests",
+  "professionalExperience": "Professional Experience",
+  "current": "Current",
+  "keyResponsibilities": "Key Responsibilities",
+  "technologyUsed": "Tools & Platforms",
+  "workingOnIt": "Working on it",
+  "downloadCv": "Download CV",
+  "loadFailed": "Couldn't load this section.",
+  "courses": "Courses"
+}

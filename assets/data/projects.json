@@ -1,0 +1,47 @@
+{
+  "projects": [
+    {
+      "projectName": "JD Library & Org Charts",
+      "imageUrl": "",
+      "imagePaths": [],
+      "icon": "account_tree",
+      "links": [],
+      "information": [
+        "Standardized the job-description library and updated org charts to clarify roles and reduce overlap."
+      ]
+    },
+    {
+      "projectName": "Annual Performance Cycles",
+      "imageUrl": "",
+      "imagePaths": [],
+      "icon": "assessment",
+      "links": [],
+      "information": [
+        "Coordinated annual performance cycles and aligned development plans with appraisal results.",
+        "Linked appraisal outcomes to succession plans and career paths."
+      ]
+    },
+    {
+      "projectName": "Annual Training Plans",
+      "imageUrl": "",
+      "imagePaths": [],
+      "icon": "school",
+      "links": [],
+      "information": [
+        "Built and monitored annual training plans with participation tracking and effectiveness checks.",
+        "Covered the full lifecycle: TNA, plan, execution follow-up and post-training evaluation."
+      ]
+    },
+    {
+      "projectName": "HR Reporting & Documentation",
+      "imageUrl": "",
+      "imagePaths": [],
+      "icon": "insights",
+      "links": [],
+      "information": [
+        "Streamlined the HR documentation cadence, improving the accuracy and timeliness of management reporting.",
+        "Issued periodic HRIS dashboards and reports for management."
+      ]
+    }
+  ]
+}

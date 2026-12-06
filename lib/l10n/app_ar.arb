@@ -1,0 +1,19 @@
+{
+  "@@locale": "ar",
+  "tabAbout": "نبذة",
+  "tabExperience": "الخبرات",
+  "tabProjects": "أبرز الإنجازات",
+  "professionalSummary": "الملخص المهني",
+  "coreSkills": "نقاط القوة الأساسية",
+  "education": "التعليم",
+  "languages": "اللغات",
+  "personalInterests": "الاهتمامات",
+  "professionalExperience": "الخبرة المهنية",
+  "current": "حالي",
+  "keyResponsibilities": "المسؤوليات الرئيسية",
+  "technologyUsed": "الأدوات والمنصات",
+  "workingOnIt": "قيد العمل",
+  "downloadCv": "تحميل السيرة الذاتية",
+  "loadFailed": "تعذر تحميل هذا القسم.",
+  "courses": "الدورات"
+}
